@@ -289,4 +289,4 @@ routes/
 ---
 
 ## 🧾 License
-MIT © 2025 Laravel Realtime Chat Example
+MIT © 2025 Laravel Realtime Chat Example by Codewithkunal404
